@@ -1,7 +1,3 @@
-Here’s a polished **README.md** draft you can use for your GitHub repository of the **Text Utility App with Dark Mode**:
-
----
-
 # 🌙 Text Utility App with Dark Mode
 
 A simple and responsive **React-based text utility application** that allows users to manipulate text, switch between dark/light themes, and navigate seamlessly with React Router.
@@ -89,9 +85,3 @@ You can easily deploy this app to:
 ## 📜 License
 
 This project is licensed under the **MIT License**.
-
----
-
-✅ This README will make your GitHub project look professional and informative.
-
-Do you want me to also create a **GitHub repo description + topics (SEO optimized tags)** for your project?
